@@ -1,0 +1,68 @@
+{
+  "name": "Example Candidate",
+  "headline": "Policy and civic technology builder",
+  "target_titles": [
+    "policy analyst",
+    "civic technologist",
+    "research associate",
+    "fellow"
+  ],
+  "target_keywords": [
+    "public interest technology",
+    "policy",
+    "research",
+    "data",
+    "fellowship"
+  ],
+  "skills": [
+    "python",
+    "sql",
+    "data analysis",
+    "research",
+    "policy writing",
+    "stakeholder engagement",
+    "program management"
+  ],
+  "preferred_domains": [
+    "civic tech",
+    "public policy",
+    "democracy",
+    "economic opportunity"
+  ],
+  "location_preferences": [
+    "remote",
+    "san francisco, ca",
+    "new york, ny",
+    "washington, dc"
+  ],
+  "remote_ok": true,
+  "work_authorizations": [
+    "us"
+  ],
+  "years_experience": 4,
+  "notes": [
+    "Interested in fellowships with applied research or implementation work.",
+    "Prefers roles with strong writing and cross-functional coordination."
+  ],
+  "evidence": [
+    {
+      "id": "ev-1",
+      "kind": "project",
+      "title": "Housing inspections analysis",
+      "summary": "Analyzed inspection inequities and built a narrative around service disparities.",
+      "skills": ["python", "sql", "data analysis", "research", "policy writing"],
+      "domains": ["public policy", "economic opportunity"],
+      "impact_tags": ["analysis", "writing", "civic tech"]
+    },
+    {
+      "id": "ev-2",
+      "kind": "work_sample",
+      "title": "Community benefits dashboard",
+      "summary": "Built and shipped a civic dashboard with stakeholder interviews and implementation planning.",
+      "skills": ["python", "program management", "stakeholder engagement"],
+      "domains": ["civic tech", "democracy"],
+      "impact_tags": ["delivery", "coordination"]
+    }
+  ]
+}
+
